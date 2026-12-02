@@ -2,7 +2,7 @@
 
 A lightweight Chrome extension for previewing and saving YouTube video thumbnails in the highest available resolution.
 
-![Extension promotional graphic](docs/promo.png)
+![Extension promotional banner](docs/marquee-promo.png)
 
 ## Features
 
@@ -11,6 +11,10 @@ A lightweight Chrome extension for previewing and saving YouTube video thumbnail
 - Shows image dimensions and provides a direct download or original image link.
 - Automatically adapts to light and dark mode.
 - No account, analytics, tracking or external JavaScript dependencies.
+
+## Preview
+
+![Extension feature overview](docs/promotional-overview.png)
 
 ## Install locally
 
