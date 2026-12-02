@@ -1,0 +1,33 @@
+# Image download for YouTube
+
+A lightweight Chrome extension for previewing and saving YouTube video thumbnails in the highest available resolution.
+
+![Extension promotional graphic](docs/promo.png)
+
+## Features
+
+- Supports regular videos, Shorts and live video pages.
+- Detects the active video and selects the highest available thumbnail from supported resolutions.
+- Shows image dimensions and provides a direct download or original image link.
+- Automatically adapts to light and dark mode.
+- No account, analytics, tracking or external JavaScript dependencies.
+
+## Install locally
+
+1. Clone or download this repository and extract it.
+2. Open `chrome://extensions` in Google Chrome.
+3. Enable Developer mode and select Load unpacked.
+4. Select the directory containing `manifest.json`.
+5. Open a YouTube video and click the extension icon.
+
+## Implementation
+
+Built with JavaScript, HTML, CSS and Chrome Extensions Manifest V3. The `activeTab` permission is used to identify the current video when the popup opens. The extension requests images directly from `https://i.ytimg.com/` and processes them locally.
+
+## Release status
+
+Version 2.0 has been submitted for Chrome Web Store review. The installation link will be added after publication.
+
+[Privacy policy](https://acalic.co/privacy/youtube-image-download/) | [Portfolio](https://acalic.co/)
+
+This is an independent extension and is not affiliated with YouTube or Google.
