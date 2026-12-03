@@ -1,6 +1,6 @@
 # Image download for YouTube
 
-A lightweight Chrome extension for previewing and saving YouTube video thumbnails in the highest available resolution.
+A lightweight Chrome extension for previewing and downloading YouTube video cover images (thumbnails) in the highest available resolution. Supports videos, Shorts and live streams.
 
 ![Extension promotional banner](docs/marquee-promo.png)
 
