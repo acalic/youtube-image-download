@@ -16,7 +16,11 @@ A lightweight Chrome extension for previewing and saving YouTube video thumbnail
 
 ![Extension feature overview](docs/promotional-overview.png)
 
-## Install locally
+## Install from Chrome Web Store
+
+[Install Image download for YouTube](https://chromewebstore.google.com/detail/hmddfalndciigbdmikpibaleammmkcbm)
+
+## Install locally (development)
 
 1. Clone or download this repository and extract it.
 2. Open `chrome://extensions` in Google Chrome.
@@ -30,7 +34,7 @@ Built with JavaScript, HTML, CSS and Chrome Extensions Manifest V3. The `activeT
 
 ## Release status
 
-Version 2.0 has been submitted for Chrome Web Store review. The installation link will be added after publication.
+Version 2.0 is published and available on the Chrome Web Store.
 
 [Privacy policy](https://acalic.co/privacy/youtube-image-download/) | [Portfolio](https://acalic.co/)
 
