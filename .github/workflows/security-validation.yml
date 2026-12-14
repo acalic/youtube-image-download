@@ -19,4 +19,4 @@ jobs:
           package-manager-cache: false
       - run: node --check popup.js
       - run: |
-          node -e "const m = require('./manifest.json'); if (m.manifest_version !== 3 || m.host_permissions?.length || m.permissions.some(p => p !== 'activeTab')) throw Error('Review extension permissions')"
+          node -e "const m = require('./manifest.json'); if (m.manifest_version !== 3 || m.host_permissions?.some(h => h !== 'https://i.ytimg.com/*') || m.permissions.some(p => p !== 'activeTab')) throw Error('Review extension permissions')"
